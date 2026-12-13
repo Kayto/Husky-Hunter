@@ -13,10 +13,17 @@
 \- Two serial connected Hunters to play a single game together\.  Currently testing via real Hunter to MAME Hunter and via a Serial bridge that mimics player 2\. Requires a faster optimised two player Pong to be useable. Oh and MAME fixes\!
 - - -
 
+**11 December 2026**
+
+* ROM reference now has its own repo\.
+\- [Husky\-Hunter\-ROM\-Reference](https://github.com/Kayto/Husky-Hunter-ROM-Reference) is a readable guide to the DEMOS 2\.2 firmware \(build `9G06h`\) and Hunter BASIC\: memory map and paging\, the DEMOS commands \(including four the manual leaves out\)\, BASIC internals\, the display\, keyboard and serial port\, useful ROM locations\, and where the ROM and the manual disagree\. It replaces the symbol index that was in [`ROM/`](ROM/)\.
+
+- - -
+
 **30 May 2026**
 
 * ROM disassembly reference added. This has been in continual development whilst working on the MAME development so quite useful. It should be considered a work in progress and subject to errors/misinterpretations for now\.
-\- New [`ROM/`](ROM/) folder with [`ROM_SYMBOLS.md`](ROM/ROM_SYMBOLS.md) — a work\-in\-progress\, address\-sorted index of routines\, data tables and RAM variables named so far from disassembly of the 1983 DEMOS 2\.2 firmware \(build `9G06h`\)\.
+\- New [`ROM/`](ROM/) folder with `ROM_SYMBOLS.md` \(now replaced by [Husky\-Hunter\-ROM\-Reference](https://github.com/Kayto/Husky-Hunter-ROM-Reference)\) — a work\-in\-progress\, address\-sorted index of routines\, data tables and RAM variables named so far from disassembly of the 1983 DEMOS 2\.2 firmware \(build `9G06h`\)\.
 
 * Serial gotchas documented\.
 \- [HUNTER\_BASIC\_GOTCHAS.md](HUNTER_BASIC_GOTCHAS.md) and [RS232\_REFERENCE.md](RS232_REFERENCE.md) updated with two hardware\-confirmed RS\-232 quirks discovered while writing the \(yet to be published\) comms test programs\: `COM OFF` raising `*STX Error` when alone mid\-program\, and handshake POKEs being silently cleared unless done *after* `OUT 132,1`\.
